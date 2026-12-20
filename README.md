@@ -8,9 +8,11 @@
 
 # ScanSci SVG
 
-让一张科研图，从想法走到可以使用、可以继续修改的作品。
+**从参考照片或草图制作可编辑的 SVG 科研插图。** 例如，画一株开花期水稻时，可以把根、茎、叶和穗分别成组，后续只改某个部件或标签。
 
-ScanSci SVG 是供 Codex 等 AI Agent 使用的科研绘图 skill。你可以描述一个对象、附上一张参考图片，或拿出已有的图件，让它协助绘制、还原、修改和排版，最后交付用于论文、教学或演示的文件。
+**Create editable scientific illustrations and botanical line drawings in SVG.** Give the agent a photo, a sketch or an existing figure. Specify which parts should remain independently editable. You get SVG source and a preview.
+
+[麻雀矢量图 / Sample SVG](assets/examples/sparrow-photo-svg/sparrow-rebuilt.svg) · [植物墨线图 / Botanical line art](skill/references/botanical-line-art.md)
 
 默认交付 **SVG 源文件和预览图**。SVG 可以放大，也便于继续调整图中的文字、颜色和部件。开始时说明“哪些部分以后还要改”，能让结果更贴合你的工作。
 
