@@ -194,3 +194,22 @@ Back up personal changes before updating an existing installation.
 Follow the license attached to each asset. Retain attribution for ScanSci material marked CC BY 4.0, including the green foxtail example credited to ScanSci. References, photographs and style sources retain their own rights.
 
 The repository has no single license covering every file. Consult the individual asset records for provenance and permissions.
+
+## About the author
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="Contact card for 川柏同学 with GitHub handle Rimagination and a WeChat QR code. Open the full-size image."></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2Fscansci-svg&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Fscansci-svg&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2Fscansci-svg&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub star history for Rimagination/scansci-svg">
+    </picture>
+  </a>
+</p>
+
+[Open the interactive Star History chart](https://www.star-history.com/?repos=Rimagination%2Fscansci-svg&type=date&legend=top-left)
