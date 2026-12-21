@@ -4,6 +4,8 @@
 
 </div>
 
+<div align="center">
+
 # ScanSci SVG
 
 **简体中文** · [English](./README.en.md)
@@ -11,6 +13,8 @@
 **从参考照片或草图制作可编辑的 SVG 科研插图。** 例如，画一株开花期水稻时，可以把根、茎、叶和穗分别成组，后续只改某个部件或标签。
 
 [开始使用](#quick-start) · [照片到 SVG](#photo-to-svg) · [植物墨线图](#botanical-ink) · [素材库](https://www.scansci.com/symbols/) · [安装](#installation)
+
+</div>
 
 <a id="photo-to-svg"></a>
 

@@ -4,6 +4,8 @@
 
 </div>
 
+<div align="center">
+
 # ScanSci SVG
 
 [简体中文](./README.md) · **English**
@@ -11,6 +13,8 @@
 **Create editable scientific illustrations and botanical line drawings in SVG.** Start with a photo, sketch, existing figure or description. Name the parts you want to revise independently and receive the SVG source and a preview.
 
 [Quick start](#quick-start) · [Photo to SVG](#photo-to-svg) · [Botanical ink](#botanical-ink) · [Asset library](https://www.scansci.com/symbols/) · [Install](#installation)
+
+</div>
 
 <a id="photo-to-svg"></a>
 
