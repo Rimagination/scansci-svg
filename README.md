@@ -2,33 +2,37 @@
 
 <a href="https://github.com/Rimagination/scansci-svg/blob/main/assets/brand/scansci-svg-banner.svg"><img src="https://cdn.jsdelivr.net/gh/Rimagination/scansci-svg@59f10882605358a124e987622d4a594c5ced800d/assets/brand/scansci-svg-banner.png" width="100%" alt="ScanSci SVG — 让科学表达生动可见"></a>
 
-<p><a href="#quick-start">开始使用</a> · <a href="#use-cases">能做什么</a> · <a href="#photo-to-svg">照片到 SVG</a> · <a href="#botanical-ink">植物墨线图</a> · <a href="https://www.scansci.com/symbols/">浏览素材库</a> · <a href="#installation">安装</a></p>
-
 </div>
 
 # ScanSci SVG
 
+**简体中文** · [English](./README.en.md)
+
 **从参考照片或草图制作可编辑的 SVG 科研插图。** 例如，画一株开花期水稻时，可以把根、茎、叶和穗分别成组，后续只改某个部件或标签。
 
-**Create editable scientific illustrations and botanical line drawings in SVG.** Give the agent a photo, a sketch or an existing figure. Specify which parts should remain independently editable. You get SVG source and a preview.
+[开始使用](#quick-start) · [照片到 SVG](#photo-to-svg) · [植物墨线图](#botanical-ink) · [素材库](https://www.scansci.com/symbols/) · [安装](#installation)
 
-[麻雀矢量图 / Sample SVG](assets/examples/sparrow-photo-svg/sparrow-rebuilt.svg) · [植物墨线图 / Botanical line art](skill/references/botanical-line-art.md)
+<a id="photo-to-svg"></a>
 
-默认交付 **SVG 源文件和预览图**。SVG 可以放大，也便于继续调整图中的文字、颜色和部件。开始时说明“哪些部分以后还要改”，能让结果更贴合你的工作。
+## 一只麻雀，从照片走进你的图里
+
+左边是 Laitche 在大阪拍摄的树麻雀，右边是根据这张照片重新绘制的 SVG。保留它站立时的体态、栗色头冠、白颊中的黑斑和折叠的翅膀，去掉石台与背景，就能把这只鸟放进自己的课件或生态场景。
+
+| 原始照片 | SVG 重建预览 |
+| --- | --- |
+| ![Laitche 拍摄的树麻雀原始照片](https://cdn.jsdelivr.net/gh/Rimagination/scansci-svg@5a3b35cdf0ec07cf45da0c0d13e722ea71f5704f/assets/examples/sparrow-photo-svg/source-photo.jpg) | ![根据同一照片重建的树麻雀 SVG，白底预览](https://cdn.jsdelivr.net/gh/Rimagination/scansci-svg@311cd880518b5a36e089e090aca0f18bbe56bedc/assets/examples/sparrow-photo-svg/rebuilt-preview.png) |
+
+SVG 背景透明，头部、喙、眼、翅膀、尾羽和腿足可以分别选中修改。这个案例采用简化的自然插画风格，羽毛边界与细纹经过概括，局部比例与照片仍有差异。
+
+[下载麻雀 SVG](assets/examples/sparrow-photo-svg/sparrow-rebuilt.svg) · [查看照片原作](https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg) · [案例与来源说明](assets/examples/sparrow-photo-svg/README.md)
+
+照片：Laitche，公有领域。SVG：ScanSci，AI 辅助绘制，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
 <a id="quick-start"></a>
 
 ## 从一句话开始
 
-安装后，把需求直接交给 Agent：
-
-> 使用 $scansci-svg，画一株开花期水稻，根、茎、叶和穗分别可编辑，用于课堂展示。
-
-也可以附上参考图：
-
-> 使用 $scansci-svg，把这张科研示意图重建成 SVG。保留构图、标签和箭头方向，让主要对象能单独修改。
-
-通常说明**画什么、用在哪里、希望保留什么、以后要改什么**就足够。物种、发育阶段、参考图片或目标期刊等已有信息，也可以一起提供。影响结果的关键条件不清楚时，Agent 会进一步确认。
+宿主需要支持看图、文件读写和预览。若选择先生成参考图、再重建 SVG，还需图像生成能力。
 
 还没有安装？把下面这句话发给支持安装 skill 的 Agent：
 
@@ -36,6 +40,22 @@
 帮我安装 https://github.com/Rimagination/scansci-svg，
 使用仓库中的 skill/ 目录作为安装内容。
 ```
+
+附上已获授权的参考图，或从一句描述开始。
+
+```text
+使用 $scansci-svg，画一株开花期水稻，根、茎、叶和穗分别可编辑，用于课堂展示。
+```
+
+默认交付 **SVG 源文件和预览图**。SVG 可以放大，也便于继续调整图中的文字、颜色和部件。开始时说明“哪些部分以后还要改”，能让结果更贴合你的工作。
+
+打开 SVG 源文件，单独选中一片叶子，检查移动叶片时是否带动了不相干的结构。再对照预览检查根、茎、叶和穗的连接。
+
+也可以附上参考图：
+
+> 使用 $scansci-svg，把这张科研示意图重建成 SVG。保留构图、标签和箭头方向，让主要对象能单独修改。
+
+通常说明**画什么、用在哪里、希望保留什么、以后要改什么**就足够。物种、发育阶段、参考图片或目标期刊等已有信息，也可以一起提供。影响结果的关键条件不清楚时，Agent 会进一步确认。
 
 <a id="use-cases"></a>
 
@@ -56,22 +76,6 @@
 需要精细临摹时，重点保留轮廓、斑纹、线条和明暗；需要后续修改时，重点组织好要一起移动或调整的部件。参考图中看不清的部分和重建后的可见差异，会在交付时说明。
 
 > 把这张鸟类插画重建成 SVG，保留羽毛斑纹，翅膀与尾羽分别可编辑。
-
-<a id="photo-to-svg"></a>
-
-### 一只麻雀，从照片走进你的图里
-
-左边是 Laitche 在大阪拍摄的树麻雀，右边是根据这张照片重新绘制的 SVG。保留它站立时的体态、栗色头冠、白颊中的黑斑和折叠的翅膀，去掉石台与背景，就能把这只鸟放进自己的课件或生态场景。
-
-| 原始照片 | SVG 重建预览 |
-| --- | --- |
-| ![Laitche 拍摄的树麻雀原始照片](https://cdn.jsdelivr.net/gh/Rimagination/scansci-svg@5a3b35cdf0ec07cf45da0c0d13e722ea71f5704f/assets/examples/sparrow-photo-svg/source-photo.jpg) | ![根据同一照片重建的树麻雀 SVG，白底预览](https://cdn.jsdelivr.net/gh/Rimagination/scansci-svg@311cd880518b5a36e089e090aca0f18bbe56bedc/assets/examples/sparrow-photo-svg/rebuilt-preview.png) |
-
-SVG 背景透明，头部、喙、眼、翅膀、尾羽和腿足可以分别选中修改。这个案例采用简化的自然插画风格，羽毛边界与细纹经过概括，局部比例与照片仍有差异。
-
-[下载麻雀 SVG](assets/examples/sparrow-photo-svg/sparrow-rebuilt.svg) · [查看照片原作](https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg) · [案例与来源说明](assets/examples/sparrow-photo-svg/README.md)
-
-照片：Laitche，公有领域。SVG：ScanSci，AI 辅助绘制，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
 ### 让多个对象组成一张完整的图
 
@@ -127,6 +131,14 @@ ScanSci SVG 支持**先生成墨线参考，再重建可编辑 SVG**。从物种
 
 修改会沿用已有源稿和部件组织。涉及标签、引线或相接的器官时，一起核对它们的位置与连接。你也可以指定 Illustrator、Inkscape 或 PowerPoint 等后续使用环境，让检查围绕实际用途展开。
 
+## 使用前，了解这几点
+
+绘图效果取决于模型的观察与构形能力、参考资料，以及后续核对。**推荐使用 GPT-6 Astra**；宿主需要支持看图、读写文件和预览，先生图后重建还需要图像生成能力。
+
+用于物种鉴别、分类学发表或其他正式科研表达时，请结合原始材料审定关键特征。可编辑性、视觉还原和科学准确性都需要各自核对；提供更清晰的参考与具体反馈，有助于持续改进结果。
+
+默认交付 SVG 和预览图。PPTX、动画及其他格式按任务调用当前环境的工具；目标软件中的字体和显示效果，需要在相应软件中确认。
+
 ## 从现成素材开始，也把作品分享出去
 
 [ScanSci 科研素材库](https://www.scansci.com/symbols/)提供按对象浏览、搜索和下载的入口。你可以先找接近需求的素材，再让 Agent 修改或组合。
@@ -148,14 +160,6 @@ ScanSci SVG 支持**先生成墨线参考，再重建可编辑 SVG**。从物种
 > 把这幅墨线图上传到 ScanSci，署名和许可沿用我已确认的设置。
 
 Agent 会根据你的明确指令准备投稿，并返回网站实际给出的发布或审核状态。素材网站由独立项目维护，账号、许可选择和投稿规则以网站当前服务为准。
-
-## 使用前，了解这几点
-
-绘图效果取决于模型的观察与构形能力、参考资料，以及后续核对。**推荐使用 GPT-6 Astra**；宿主需要支持看图、读写文件和预览，先生图后重建还需要图像生成能力。
-
-用于物种鉴别、分类学发表或其他正式科研表达时，请结合原始材料审定关键特征。可编辑性、视觉还原和科学准确性都需要各自核对；提供更清晰的参考与具体反馈，有助于持续改进结果。
-
-默认交付 SVG 和预览图。PPTX、动画及其他格式按任务调用当前环境的工具；目标软件中的字体和显示效果，需要在相应软件中确认。
 
 <a id="installation"></a>
 
